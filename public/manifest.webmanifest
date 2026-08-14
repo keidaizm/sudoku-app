@@ -1,0 +1,10 @@
+{
+  "name": "ひと駅数独",
+  "short_name": "ひと駅数独",
+  "description": "すきま時間に遊べる20ステージの数独",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#287b70",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
